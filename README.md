@@ -14,6 +14,7 @@ Engenharia de Dados desde 2015, com experiência em diferentes arquiteturas e te
 
 ## 📚 Estudos e experimentações
 
+- Databricks
 - Harness.io — CI/CD e automação de pipelines.
 - Spec-Driven Development (SDD).
 - LLMs locais e aplicações com RAG.
